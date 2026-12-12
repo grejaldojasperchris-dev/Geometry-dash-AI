@@ -1,0 +1,12 @@
+{
+  "geode": "v4.10.0",
+  "gd": {
+    "android": "*",
+    "win": "*"
+  },
+  "id": "jasper.ai-chat",
+  "name": "AI Chat",
+  "version": "v1.0.0",
+  "developer": "jasper109555",
+  "description": "Sends a message to your Cloudflare Worker AI and shows the reply."
+}

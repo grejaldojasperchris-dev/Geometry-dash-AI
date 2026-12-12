@@ -1,0 +1,26 @@
+name: Build Geode Mod
+
+on:
+  push:
+    branches: [ main ]
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Build Android64 .geode
+        id: build
+        uses: geode-sdk/build-geode-mod@main
+        with:
+          sdk: latest
+          target: Android64
+
+      - name: Upload .geode file
+        uses: actions/upload-artifact@v4
+        with:
+          name: jasper-ai-chat-android64
+          path: ${{ steps.build.outputs.build-output }}
+          
